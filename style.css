@@ -1,0 +1,162 @@
+/* CSS RESET */
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+* {
+  margin: 0;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    interpolate-size: allow-keywords;
+  }
+}
+
+body {
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+img, picture, video, canvas, svg {
+  display: block;
+  max-width: 100%;
+}
+
+input, button, textarea, select {
+  font: inherit;
+}
+
+p, h1, h2, h3, h4, h5, h6 {
+  overflow-wrap: break-word;
+}
+
+p {
+  text-wrap: pretty;
+}
+h1, h2, h3, h4, h5, h6 {
+  text-wrap: balance;
+}
+
+#root, #__next {
+  isolation: isolate;
+}
+/* CSS RESET */
+
+td, th {
+  border: 2px solid black;
+  padding: 0.5rem;
+  text-align: center;
+  padding: 1rem;
+  font-weight: bold;
+  background-color: rgb(255, 255, 255, 0.3);
+  font-size: 1.1rem;
+}
+
+th {
+  font-size: 1.5rem;
+  background-color: rgb(0, 0, 0, 0.4);
+  color: white;
+}
+
+table {
+  border-collapse: collapse;
+  margin-top: 4rem;
+}
+
+#container {
+  min-height: 100vh;
+  background: no-repeat center/cover url("images/violet.png");
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+}
+
+#body {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+h1 {
+  margin-top: 2rem;
+  font-size: 3rem;
+  color: white;
+}
+
+button {
+  margin: 0 0.5rem;
+  padding: 0.4rem;
+  border:1px solid #999;
+  border-radius: 5px;
+  font-weight: bold;
+  background-color: rgb(255, 255, 255, 0.8);
+}
+
+#add_book {
+  margin-top: 2rem;
+  padding: 0.6rem 1.5rem;
+}
+
+::backdrop {
+  background-color: RGB(0, 0, 0, 0.8);
+  opacity: 0.75;
+}
+
+dialog {
+  margin: auto;
+  border-radius: 12px;
+  padding: 1.5rem;
+  background-color: rgb(255, 255, 255, 0.8);
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+input, select {
+  margin-bottom: 0.5rem;
+  border-radius: 5px;
+  border: 1px solid #E5E7EB;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  padding-left: 0.5rem;
+}
+
+select {
+  padding: 0.3rem;
+}
+
+.input-title {
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  font-weight: 600;
+  font-size: 0.9rem;
+  color: #464646; 
+}
+
+form>h2 {
+  font-size: 1.2rem;
+  margin-bottom: 1rem;
+}
+
+button[type="submit"] {
+  margin: 1rem 0 0 0;
+}
+
+input:focus, select:focus {
+  outline: none;
+  border:1px solid blue;
+  box-shadow: 0 4px 8px -2px rgba(0, 0, 0, 0.2);
+}
+
+#footer {
+  font-size: 1.7rem;
+  font-weight: bold;
+  color: white;
+  background-color: rgb(0, 0, 0, 0.2);
+  border-radius: 10px;
+  padding: 0.6rem 0;
+  margin-bottom: 1rem;
+}

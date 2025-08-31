@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ヴァイオレットの図書館</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <div id="container">
+        <div id="body">
+            <h1>ヴァイオレットの図書館</h1>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Title</th>
+                        <th>Author</th>
+                        <th>Pages</th>
+                        <th>Status</th>
+                        <th>Actions</th>
+                    </tr> 
+                </thead>
+                <tbody id="table_body">
+                </tbody>
+            </table>
+        <dialog>
+            <form action="">
+                <h2>Add a book to the library:</h2>
+                <label for="title">
+                    <span class="input-title">TITLE</span>
+                </label>
+                <input type="text" name="title" id="title" required>
+                <label for="author">
+                    <span class="input-title">AUTHOR</span>
+                </label>
+                <input type="text" name="author" id="author" required>
+                <label for="pages">
+                    <span class="input-title">PAGES</span>
+                </label>
+                <input type="number" name="pages" id="pages" min="1" required>
+                <label for="status">
+                    <span class="input-title">STATUS</span>
+                </label>
+                <select id="status" name="status">
+                    <option value="Planning">Planning</option>
+                    <option value="Reading">Reading</option>
+                    <option value="Read">Read</option>
+                </select>
+                <button type="submit">Add</button>
+            </form>
+        </dialog>
+        <button id="add_book">Add Book</button>
+        </div>
+        <div id="footer">
+            <p>「お初にお目にかかります。<br>&nbsp;&nbsp;&nbsp;&nbsp;お客様がお望みなら、
+                どこでも駆けつけます。<br>&nbsp;&nbsp;&nbsp;&nbsp;自動手記人形サービス、
+                ヴァイオレット・エヴァーガーデンです」</p>
+        </div>
+    </div>
+</body>
+</html>
