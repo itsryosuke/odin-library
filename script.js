@@ -1,17 +1,29 @@
 const myLibrary = []
 
-function Book(title, author, pages, status) {
-    if (!new.target) {
-    throw Error("You must use the 'new' operator to call the constructor");
+class Book {
+    constructor(title, author, pages, status) {
+        this.title = title;
+        this.author = author;
+        this.pages = pages;
+        this.status = status;
+        Object.defineProperty(this, "id", {
+            value: self.crypto.randomUUID(),
+            enumerable: false,
+        })
     }
-    this.title = title;
-    this.author = author;
-    this.pages = pages;
-    this.status = status;
-    Object.defineProperty(this, "id", {
-        value: self.crypto.randomUUID(),
-        enumerable: false,
-    })
+    toggleStatus() {
+        switch (this.status) {
+        case "Planning":
+            this.status = "Reading";
+            break;
+        case "Reading":
+            this.status = "Read";
+            break;
+        case "Read":
+            this.status = "Planning";
+            break;
+        }
+    }
 }
 
 function addBookToLibrary(title, author, pages, status) {
@@ -80,19 +92,3 @@ form.addEventListener("submit", (event) => {
     displayBooks();
     dialog.close();
 })
-
-Book.prototype.toggleStatus = function() {
-    switch (this.status) {
-        case "Planning":
-            this.status = "Reading";
-            break;
-        case "Reading":
-            this.status = "Read";
-            break;
-        case "Read":
-            this.status = "Planning";
-            break;
-    }
-}
-
-
